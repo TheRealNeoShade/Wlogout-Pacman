@@ -52,3 +52,10 @@ git clone https://github.com/TheRealNeoShade/Wlogout-Pacman.git
 ```
 cp -r Wlogout-Pacman/* ~/.config/wlogout/
 ```
+## 🙏 Acknowledgements
+
+- This theme is built on top of [wlogout](https://github.com/ArtsyMacaw/wlogout).  
+  Thanks to the original author for creating this amazing logout tool.
+
+- Uses [Matugen](https://github.com/InioX/matugen) for dynamic color generation.  
+  Thanks to the developers for making color theming simple and flexible.
