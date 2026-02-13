@@ -16,6 +16,18 @@ https://github.com/user-attachments/assets/4a803545-4321-4a3f-9e72-572676338aa9
 
 ---
 
+## ⚡ Prerequisites
+
+Before using this theme, make sure you have installed:
+
+- **wlogout** – required for logout menu  
+- **Matugen color generator CSS file** – to generate dynamic theme colors  
+  (This is required for the theme to display colors correctly)  
+
+> Without these, the theme will not render as intended.
+
+---
+
 ## ✨ Features
 
 - 🎨 Matugen-based dynamic theming
@@ -26,3 +38,17 @@ https://github.com/user-attachments/assets/4a803545-4321-4a3f-9e72-572676338aa9
 
 ---
 
+Got it Sire — we can make the Installation section very clear so anyone can just copy your theme into their ~/.config/wlogout/ folder. Here’s an updated version with that focus:
+
+## 📂 Installation
+
+1. **Clone the repository:**
+
+```bash
+git clone https://github.com/TheRealNeoShade/Wlogout-Pacman.git
+
+```
+2. **Copy the theme files into your wlogout config folder:**
+```
+cp -r Wlogout-Pacman/* ~/.config/wlogout/
+```
