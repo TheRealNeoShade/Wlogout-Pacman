@@ -12,7 +12,7 @@ Minimal, aesthetic, and made to match your system palette automatically.
 
 ## 📸 Preview
 
-
+https://github.com/user-attachments/assets/4a803545-4321-4a3f-9e72-572676338aa9
 
 ---
 
