@@ -38,8 +38,6 @@ Before using this theme, make sure you have installed:
 
 ---
 
-Got it Sire — we can make the Installation section very clear so anyone can just copy your theme into their ~/.config/wlogout/ folder. Here’s an updated version with that focus:
-
 ## 📂 Installation
 
 1. **Clone the repository:**
