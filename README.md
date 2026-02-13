@@ -10,6 +10,12 @@ Minimal, aesthetic, and made to match your system palette automatically.
 
 ---
 
+## 📸 Preview
+
+
+
+---
+
 ## ✨ Features
 
 - 🎨 Matugen-based dynamic theming
@@ -19,7 +25,4 @@ Minimal, aesthetic, and made to match your system palette automatically.
 - 🐧 Perfect for Hyprland / Wayland setups
 
 ---
-
-## 📸 Preview
-![Preview](/home/neo/github-pr/assets/preview.png)
 
